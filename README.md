@@ -47,6 +47,5 @@
 
 ### 项目演示
 
-<img width="2522" height="1352" alt="演示1" src="https://github.com/user-attachments/assets/1cc056ff-bdba-440d-9345-f05ade9cc2f8" />
 
 
