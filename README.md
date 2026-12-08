@@ -1,5 +1,6 @@
 # ai_chat
 企业法务咨询助手
+基于 Spring Boot 3 +Spring AI + RAG + Tool Calling + MCP 的 AI 法务咨询助手，支持多轮对话、持久化记忆、RAG 知识库检索，并具备自主思考与工具调用能力回答用户常见的法务问题。
 
 ##### 项目模块图
 <img width="699" height="1015" alt="image" src="https://github.com/user-attachments/assets/0e428a06-6d30-4396-b042-2789efabe1ff" />
@@ -47,5 +48,6 @@
 
 ### 项目演示
 
+<img width="2522" height="1272" alt="演示1" src="https://github.com/user-attachments/assets/5a02dea4-18cd-48ea-a024-d02904d58ed5" />
 
 
